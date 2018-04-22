@@ -81,10 +81,5 @@ OVRInputの指定キーコード文字列の例を以下に示す。
 | ovr_DpadRight         | Oculus Remote 右
 
 
-
-
-
-
-
 [KeyCode]:https://docs.unity3d.com/ja/560/ScriptReference/KeyCode.html
 [KeyMap]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
