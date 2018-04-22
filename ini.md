@@ -3,11 +3,11 @@
 iniファイルの項目を以下に示す。  
 **すべて[Config]セクション** とする。
 
-| キー                 |型      |デフォルト   | 対応版 |説明            
+| キー                 |型      |デフォルト   | 版 |説明            
 |:---------------------|:-----:|:---------:|:---:|:----------------
 |ToggleWindow          |KeyCode| F12       | - |メニュー表示キー
 |ToggleWindowModifier  |string | -         | - | メニュー表示キーの修飾キー(alt, control, shiftを指定可能)<br> (カンマ区切りで複数指定可)<br> 指定キーのいずれか一つで判定
-|PlayStopKeyCode       |string| null       | - | すべてのエフェクトを停止するキー. カンマ区切りで複数キーを指定
+|PlayStopKeyCode       |string| null       | 0.2.0 | すべてのエフェクトを停止するキー. カンマ区切りで複数キーを指定
 |efkDir                |string | --        | - | efkディレクトリ<br>指定パスが存在しない場合はUnityInjector\Config\efkを使用
 |SliderMaxLocation     | float |  2        | - | 位置をするスライダーの最大値
 |SliderMaxScale        | float |  10       | - | スケールを指定するスライダーの最大値
