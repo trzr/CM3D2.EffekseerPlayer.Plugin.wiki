@@ -53,34 +53,41 @@ PlayStopKeyCode=Shift,F1
 
 OVRInputの指定キーコード文字列の例を以下に示す。
 
-| キーコード           |説明            
+| キーコード           |　Oculusの場合            
 |:------------------|:-------------
-| ovr_A             | Oculus Touch A
-| ovr_B             | Oculus Touch B
-| ovr_X             | Oculus Touch X
-| ovr_Y             | Oculus Touch Y
-| ovr_Y             | Oculus Touch Y
-| ovr_Start         | Oculus Touch Start(メニューボタン)
-| ovr_Back          | Oculus Remote Back, 他
-| ovr_LIndexTrigger | Oculus Touch 左人差し指トリガー
-| ovr_LHandTrigger  | Oculus Touch 左中指トリガー
-| ovr_LThumbstick   | Oculus Touch 左アナログスティック
-| ovr_LThumbstickUp | Oculus Touch 左アナログスティック上
-| ovr_LThumbstickDown  | Oculus Touch 左アナログスティック下
-| ovr_LThumbstickLeft  | Oculus Touch 左アナログスティック左
-| ovr_LThumbstickRight | Oculus Touch 左アナログスティック右
-| ovr_RIndexTrigger    | Oculus Touch 右人差し指トリガー
-| ovr_RHandTrigger     | Oculus Touch 右中指トリガー
-| ovr_RThumbstick      | Oculus Touch 右アナログスティック
-| ovr_RThumbstickUp    | Oculus Touch 右アナログスティック上
-| ovr_RThumbstickDown  | Oculus Touch 右アナログスティック下
-| ovr_RThumbstickLeft  | Oculus Touch 右アナログスティック左
-| ovr_RThumbstickRight | Oculus Touch 右アナログスティック右
-| ovr_DpadUp           | Oculus Remote 上
-| ovr_DpadDown          | Oculus Remote 下
-| ovr_DpadLeft          | Oculus Remote 左
-| ovr_DpadRight         | Oculus Remote 右
+| ovr_A             | Touch A
+| ovr_B             | Touch B
+| ovr_X             | Touch X
+| ovr_Y             | Touch Y
+| ovr_LIndexTrigger | Touch 左人差し指トリガー
+| ovr_LHandTrigger  | Touch 左中指トリガー
+| ovr_LThumbstick   | Touch 左アナログスティック
+| ovr_LThumbstickUp | Touch 左アナログスティック上
+| ovr_LThumbstickDown  | Touch 左アナログスティック下
+| ovr_LThumbstickLeft  | Touch 左アナログスティック左
+| ovr_LThumbstickRight | Touch 左アナログスティック右
+| ovr_RIndexTrigger    | Touch 右人差し指トリガー
+| ovr_RHandTrigger     | Touch 右中指トリガー
+| ovr_RThumbstick      | Touch 右アナログスティック
+| ovr_RThumbstickUp    | Touch 右アナログスティック上
+| ovr_RThumbstickDown  | Touch 右アナログスティック下
+| ovr_RThumbstickLeft  | Touch 右アナログスティック左
+| ovr_RThumbstickRight | Touch 右アナログスティック右
+| ovr_Start            | Touch Start(メニューボタン)/Remote Start
+| ovr_Back             | Remote Back
+| ovr_DpadUp           | Remote 上
+| ovr_DpadDown         | Remote 下
+| ovr_DpadLeft         | Remote 左
+| ovr_DpadRight        | Remote 右
 
+<a href="https://docs.unity3d.com/ja/560/Manual/OculusControllers.html">
+<img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18405853_1107404429366026_8436714210695577600_n.png?_nc_cat=0&oh=e0a9837e0833e81f432594089749c126&oe=5B6AE2C0" height="240" alt="Oculus Remote">
+</a>
 
+<a href="https://docs.unity3d.com/ja/560/Manual/OculusControllers.html">
+<img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18316360_1107404456032690_2343950540339150848_n.png?_nc_cat=0&oh=32a9a0c0e8452c6754ab532d70a723e5&oe=5B953FFE", height="240" alt="Oculus Touch" >
+</a>
+
+[OculusController]:https://docs.unity3d.com/ja/560/Manual/OculusControllers.html
 [KeyCode]:https://docs.unity3d.com/560/Documentation/ScriptReference/KeyCode.html
 [KeyMap]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
