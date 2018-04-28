@@ -21,7 +21,10 @@ iniファイルの項目を以下に示す。
 |isRightHandled<br>CoordinateSystem| bool | false | - | エフェクトの座標系(trueなら1.3以前と同じように読み込まれる)
 |enableDistortion       | bool |  true      | - | 歪みエフェクトを有効にする(falseにすると描画処理が軽くなる)
 |suppressMultiplePlaySound | bool | false   | 0.1.0 | trueの場合にエフェクト音の再生で多重再生を抑制する
-
+|EnableScenes          | string | -        | 0.2.0| 有効化するシーン番号（カンマ区切り）
+|DisableScenes         | string | -        | 0.2.0| 無効化するシーン番号（カンマ区切り）
+|EnableOHScenes        | string | -        | 0.2.0| Chu-B版で有効化するシーン番号（カンマ区切り）
+|DisableOHScenes       | string | -        | 0.2.0| Chu-B版で無効化するシーン番号（カンマ区切り）
 
 #### ○設定例１: UI表示キーの変更
 以下の設定では、Shift+F12でウィンドウの開閉が可能になる。
@@ -36,14 +39,27 @@ ToggleWindow=F12
 ToggleWindowModifier=shift
 ~~~
 
-#### ○設定例2: 停止キーの設定
-PlayStopKeyCodeは、GUI操作無しでエフェクトを停止するキーコードである。  
+#### ○設定例２: エディット画面と撮影モードで動作しないようにする場合  
+
+通常版・Chu-B版ともに設定した例 (シーン番号はACCexの[wiki](https://github.com/trzr/CM3D2.AlwaysColorChangeEx.Plugin/wiki/Scene)を参照)  
+
+~~~ ini
+; 設定ファイル
+[Config]
+; 強制的に無効化するシーン番号
+DisableScenes=5,27
+; 強制的に無効化するシーン番号(ChuB版)
+DisableOHScenes=4,21
+~~~
+
+#### ○設定例3: 停止キーの設定
+PlayStopKeyCode/PlayStopKeyCodeVRは、GUI操作無しでエフェクトを停止するキーコードである。  
 カンマ区切りで複数のキーを指定可能であるが、  
 複数指定した場合は、すべてのキーを同時に押下した場合にのみ動作する。  
 指定可能なキーコードはUnityの標準[KeyCode][]の他、  
 Shift,Alt,ControlなどのEventModifiers、  
 OVRInput.RawButton(接頭辞としてovr_を付加すること)をサポートする。  
-以下の設定では、Shift+F1でエフェクトを全停止するようになります。  
+以下の設定では、Shift+F1でエフェクトを全停止するようになる。  
 
 ~~~ ini
 ; 設定ファイル
