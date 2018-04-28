@@ -80,7 +80,7 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 | ovr_DpadLeft         | Remote 左
 | ovr_DpadRight        | Remote 右
 
-コントローラとキーコードの対応イメージは以下のイメージを参照のこと。<br>　　
+コントローラとキーコードの対応は以下を参考に。<br>　　
 <a href="https://docs.unity3d.com/ja/560/Manual/OculusControllers.html">
 <img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18405853_1107404429366026_8436714210695577600_n.png?_nc_cat=0&oh=e0a9837e0833e81f432594089749c126&oe=5B6AE2C0" height="240" alt="Oculus Remote">
 </a>
