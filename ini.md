@@ -51,9 +51,9 @@ OVRInput.RawButton(接頭辞としてovr_を付加すること)をサポート�
 PlayStopKeyCode=Shift,F1
 ~~~
 
-OVRInputの指定キーコード文字列の例を以下に示す。
+OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対応表を以下に示す。　　
 
-| キーコード           |　Oculusの場合            
+| iniに指定するキーコード |　Oculusの場合            
 |:------------------|:-------------
 | ovr_A             | Touch A
 | ovr_B             | Touch B
@@ -80,6 +80,7 @@ OVRInputの指定キーコード文字列の例を以下に示す。
 | ovr_DpadLeft         | Remote 左
 | ovr_DpadRight        | Remote 右
 
+コントローラとキーコードの対応イメージは以下のイメージを参照のこと。<br>　　
 <a href="https://docs.unity3d.com/ja/560/Manual/OculusControllers.html">
 <img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18405853_1107404429366026_8436714210695577600_n.png?_nc_cat=0&oh=e0a9837e0833e81f432594089749c126&oe=5B6AE2C0" height="240" alt="Oculus Remote">
 </a>
