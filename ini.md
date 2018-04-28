@@ -22,6 +22,7 @@ iniファイルの項目を以下に示す。
 |enableDistortion       | bool |  true      | - | 歪みエフェクトを有効にする(falseにすると描画処理が軽くなる)
 |suppressMultiplePlaySound | bool | false   | 0.1.0 | trueの場合にエフェクト音の再生で多重再生を抑制する
 
+
 #### ○設定例１: UI表示キーの変更
 以下の設定では、Shift+F12でウィンドウの開閉が可能になる。
 
@@ -92,3 +93,4 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 [OculusController]:https://docs.unity3d.com/ja/560/Manual/OculusControllers.html
 [KeyCode]:https://docs.unity3d.com/560/Documentation/ScriptReference/KeyCode.html
 [KeyMap]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
+
