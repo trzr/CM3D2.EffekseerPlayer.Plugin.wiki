@@ -21,7 +21,7 @@ Effekseerプロジェクト上でwavファイルを指定した場合、
 #### ◆サンプルセット
 [Effekseer]で提供されているエフェクト(CC-0ライセンス)の一部を.efkに変換したサンプルセットを[ロダ]に置いてあります。  
 これ以外にも[Effekseer][]のサイトでは素晴らしいエフェクトが多数提供されていますので、  
-ご興味のある方は、[公式サイト](https://effekseer.github.io/jp/contribute.html)から入手してください。  
+ご興味のある方は、[公式サイト](https://effekseer.github.io/jp/contribute.html)にアクセスしてみてください。  
 配布されているefkprojから.efk形式にエクスポートすることで、本プラグインから利用できるようになります。  
 
 
