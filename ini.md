@@ -1,7 +1,7 @@
 ### ◇Config/EffekseerPlayerPlugin.ini
 
-iniファイルの項目を以下に示す。  
-**すべて[Config]セクション** とする。
+iniファイルの項目を以下に示します。  
+**すべて[Config]セクション** となります。
 
 | キー                 |型      |デフォルト | 版    | 説明
 |:---------------------|:------:|:---------:|:-----:|:----------------
@@ -27,7 +27,7 @@ iniファイルの項目を以下に示す。
 |DisableOHScenes       | string | -         | 0.2.0 | Chu-B版で無効化するシーン番号（カンマ区切り）
 
 #### ○設定例１: UI表示キーの変更
-以下の設定では、Shift+F12でウィンドウの開閉が可能になる。
+以下の設定では、Shift+F12でウィンドウの開閉が可能になります。
 
 ~~~ ini
 ; 設定ファイル
@@ -53,13 +53,13 @@ DisableOHScenes=4,21
 ~~~
 
 #### ○設定例3: 停止キーの設定
-PlayStopKeyCode/PlayStopKeyCodeVRは、GUI操作無しでエフェクトを停止するキーコードである。  
-カンマ区切りで複数のキーを指定可能であるが、  
-複数指定した場合は、すべてのキーを同時に押下した場合にのみ動作する。  
+PlayStopKeyCode/PlayStopKeyCodeVRは、GUI操作無しでエフェクトを停止するキーコードです。  
+カンマ区切りで複数のキーを指定可能ですが、  
+複数指定した場合は、すべてのキーを同時に押下した場合にのみ動作します。  
 指定可能なキーコードはUnityの標準[KeyCode][]の他、  
 Shift,Alt,ControlなどのEventModifiers、  
-OVRInput.RawButton(接頭辞としてovr_を付加すること)をサポートする。  
-以下の設定では、Shift+F1でエフェクトを全停止するようになる。  
+OVRInput.RawButton(接頭辞としてovr_を付加すること)をサポートします。  
+以下の設定では、Shift+F1でエフェクトを全停止するようになります。  
 
 ~~~ ini
 ; 設定ファイル
@@ -68,7 +68,7 @@ OVRInput.RawButton(接頭辞としてovr_を付加すること)をサポート�
 PlayStopKeyCode=Shift,F1
 ~~~
 
-OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対応表を以下に示す。　　
+OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対応表を以下に示します。　　
 
 | iniに指定するキーコード |　Oculusの場合
 |:------------------|:-------------
