@@ -3,28 +3,28 @@
 iniファイルの項目を以下に示す。  
 **すべて[Config]セクション** とする。
 
-| キー                 |型      |デフォルト   | 版 |説明            
-|:---------------------|:-----:|:---------:|:---:|:----------------
-|ToggleWindow          |KeyCode| F12       | - |メニュー表示キー
-|ToggleWindowModifier  |string | -         | - | メニュー表示キーの修飾キー(alt, control, shiftを指定可能)<br> (カンマ区切りで複数指定可)<br> 指定キーのいずれか一つで判定
-|PlayStopKeyCode       |string| null       | 0.2.0 | すべてのエフェクトを停止するキー. カンマ区切りで複数キーを指定
-|PlayStopKeyCodeVR     |string| null       | 0.2.0 | すべてのエフェクトを停止するキー. VRモードの場合にのみ有効
-|efkDir                |string | --        | - | efkディレクトリ<br>指定パスが存在しない場合はUnityInjector\Config\efkを使用
-|SliderMaxLocation     | float |  2        | - | 位置をするスライダーの最大値
-|SliderMaxScale        | float |  10       | - | スケールを指定するスライダーの最大値
-|SliderMaxSpeed        | float |  10       | 0.1.0 | 再生速度を指定するスライダーの最大値
-|SSWithoutUI 　　　　　　　　| bool  |  false    | 0.1.0 | スクリーンショット撮影時にUIを消すか
-|WindowSizeRate        | float |   0       | - | 解像度のレート:1で等倍. 0以下で解像度に合わせて自動算出(まだ微妙)
-|effectInstances       | int  | 1600       | - | エフェクトインスタンスの最大数
-|maxSquares            | int  | 8192       | - | 描画できる四角形の最大数
-|soundInstances        | int  |   16       | - | サウンドインスタンスの最大数
+| キー                 |型      |デフォルト | 版    | 説明
+|:---------------------|:------:|:---------:|:-----:|:----------------
+|ToggleWindow          |KeyCode | F12       | -     |メニュー表示キー
+|ToggleWindowModifier  |string  | -         | -     | メニュー表示キーの修飾キー(alt, control, shiftを指定可能)<br> (カンマ区切りで複数指定可)<br> 指定キーのいずれか一つで判定
+|PlayStopKeyCode       |string  | null      | 0.2.0 | すべてのエフェクトを停止するキー. カンマ区切りで複数キーを指定
+|PlayStopKeyCodeVR     |string  | null      | 0.2.0 | すべてのエフェクトを停止するキー. VRモードの場合にのみ有効
+|efkDir                |string  | --        | -     | efkディレクトリ<br>指定パスが存在しない場合はUnityInjector\Config\efkを使用
+|SliderMaxLocation     | float  |  2        | -     | 位置をするスライダーの最大値
+|SliderMaxScale        | float  |  10       | -     | スケールを指定するスライダーの最大値
+|SliderMaxSpeed        | float  |  10       | 0.1.0 | 再生速度を指定するスライダーの最大値
+|SSWithoutUI 　　　　　| bool   |  false    | 0.1.0 | スクリーンショット撮影時にUIを消すか
+|WindowSizeRate        | float  |   0       | -     | 解像度のレート:1で等倍. 0以下で解像度に合わせて自動算出(まだ微妙)
+|effectInstances       | int    | 1600      | -     | エフェクトインスタンスの最大数
+|maxSquares            | int    | 8192      | -     | 描画できる四角形の最大数
+|soundInstances        | int    |   16      | -     | サウンドインスタンスの最大数
 |isRightHandled<br>CoordinateSystem| bool | false | - | エフェクトの座標系(trueなら1.3以前と同じように読み込まれる)
-|enableDistortion       | bool |  true      | - | 歪みエフェクトを有効にする(falseにすると描画処理が軽くなる)
+|enableDistortion       | bool  | true      | -     | 歪みエフェクトを有効にする(falseにすると描画処理が軽くなる)
 |suppressMultiplePlaySound | bool | false   | 0.1.0 | trueの場合にエフェクト音の再生で多重再生を抑制する
-|EnableScenes          | string | -        | 0.2.0| 有効化するシーン番号（カンマ区切り）
-|DisableScenes         | string | -        | 0.2.0| 無効化するシーン番号（カンマ区切り）
-|EnableOHScenes        | string | -        | 0.2.0| Chu-B版で有効化するシーン番号（カンマ区切り）
-|DisableOHScenes       | string | -        | 0.2.0| Chu-B版で無効化するシーン番号（カンマ区切り）
+|EnableScenes          | string | -         | 0.2.0 | 有効化するシーン番号（カンマ区切り）
+|DisableScenes         | string | -         | 0.2.0 | 無効化するシーン番号（カンマ区切り）
+|EnableOHScenes        | string | -         | 0.2.0 | Chu-B版で有効化するシーン番号（カンマ区切り）
+|DisableOHScenes       | string | -         | 0.2.0 | Chu-B版で無効化するシーン番号（カンマ区切り）
 
 #### ○設定例１: UI表示キーの変更
 以下の設定では、Shift+F12でウィンドウの開閉が可能になる。
@@ -70,7 +70,7 @@ PlayStopKeyCode=Shift,F1
 
 OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対応表を以下に示す。　　
 
-| iniに指定するキーコード |　Oculusの場合            
+| iniに指定するキーコード |　Oculusの場合
 |:------------------|:-------------
 | ovr_A             | Touch A
 | ovr_B             | Touch B
@@ -109,4 +109,3 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 [OculusController]:https://docs.unity3d.com/ja/560/Manual/OculusControllers.html
 [KeyCode]:https://docs.unity3d.com/560/Documentation/ScriptReference/KeyCode.html
 [KeyMap]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
-
