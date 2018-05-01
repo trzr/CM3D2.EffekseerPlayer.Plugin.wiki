@@ -98,14 +98,14 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 | ovr_DpadRight        | Remote 右
 
 コントローラとキーコードの対応は以下を参考に。<br>　　
-<a href="https://docs.unity3d.com/ja/560/Manual/OculusControllers.html">
-<img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18405853_1107404429366026_8436714210695577600_n.png?_nc_cat=0&oh=e0a9837e0833e81f432594089749c126&oe=5B6AE2C0" height="240" alt="Oculus Remote">
+<a href="https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/">
+<img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18405853_1107404429366026_8436714210695577600_n.png?_nc_cat=0&oh=2df209968c08d832d077a49241cbc2af&oe=5B926FC0" height="240" alt="Oculus Remote">
 </a>
 
-<a href="https://docs.unity3d.com/ja/560/Manual/OculusControllers.html">
+<a href="https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/">
 <img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18316360_1107404456032690_2343950540339150848_n.png?_nc_cat=0&oh=32a9a0c0e8452c6754ab532d70a723e5&oe=5B953FFE", height="240" alt="Oculus Touch" >
 </a>
 
-[OculusController]:https://docs.unity3d.com/ja/560/Manual/OculusControllers.html
+[OculusController]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
 [KeyCode]:https://docs.unity3d.com/560/Documentation/ScriptReference/KeyCode.html
 [KeyMap]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
