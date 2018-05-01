@@ -70,32 +70,34 @@ PlayStopKeyCode=Shift,F1
 
 OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対応表を以下に示します。　　
 
-| iniに指定するキーコード |　Oculusの場合
-|:------------------|:-------------
-| ovr_A             | Touch A
-| ovr_B             | Touch B
-| ovr_X             | Touch X
-| ovr_Y             | Touch Y
-| ovr_LIndexTrigger | Touch 左人差し指トリガー
-| ovr_LHandTrigger  | Touch 左中指トリガー
-| ovr_LThumbstick   | Touch 左アナログスティック
-| ovr_LThumbstickUp | Touch 左アナログスティック上
-| ovr_LThumbstickDown  | Touch 左アナログスティック下
-| ovr_LThumbstickLeft  | Touch 左アナログスティック左
-| ovr_LThumbstickRight | Touch 左アナログスティック右
-| ovr_RIndexTrigger    | Touch 右人差し指トリガー
-| ovr_RHandTrigger     | Touch 右中指トリガー
-| ovr_RThumbstick      | Touch 右アナログスティック
-| ovr_RThumbstickUp    | Touch 右アナログスティック上
-| ovr_RThumbstickDown  | Touch 右アナログスティック下
-| ovr_RThumbstickLeft  | Touch 右アナログスティック左
-| ovr_RThumbstickRight | Touch 右アナログスティック右
-| ovr_Start            | Touch Start(メニューボタン)/Remote Start
-| ovr_Back             | Remote Back
-| ovr_DpadUp           | Remote 上
-| ovr_DpadDown         | Remote 下
-| ovr_DpadLeft         | Remote 左
-| ovr_DpadRight        | Remote 右
+| iniに指定する文字列  | Oculus                     | VIVE (未確認)
+|:---------------------|:---------------------------|:-------------
+| ovr_A                | Touch A                    | Right Controller Menu Button
+| ovr_B                | Touch B                    | 
+| ovr_X                | Touch X                    | Left Controller Menu Button
+| ovr_Y                | Touch Y                    | 
+| ovr_LIndexTrigger    | Touch 左人差し指トリガー   | Left Controller Trigger
+| ovr_LHandTrigger     | Touch 左中指トリガー       | Left Controller Grip Button
+| ovr_LThumbstick      | Touch 左アナログスティック | Left Controller Trackpad
+| ovr_LThumbstickUp    | Touch 左アナログスティック上 |
+| ovr_LThumbstickDown  | Touch 左アナログスティック下 |
+| ovr_LThumbstickLeft  | Touch 左アナログスティック左 |
+| ovr_LThumbstickRight | Touch 左アナログスティック右 |
+| ovr_RIndexTrigger    | Touch 右人差し指トリガー   | Right Controller Trigger
+| ovr_RHandTrigger     | Touch 右中指トリガー       | Right Controller Grip Button
+| ovr_RThumbstick      | Touch 右アナログスティック | Right Controller Trackpad
+| ovr_RThumbstickUp    | Touch 右アナログスティック上 |
+| ovr_RThumbstickDown  | Touch 右アナログスティック下 |
+| ovr_RThumbstickLeft  | Touch 右アナログスティック左 |
+| ovr_RThumbstickRight | Touch 右アナログスティック右 |
+| ovr_Start            | Touch Start(メニューボタン)/Remote Start |
+| ovr_Back             | Remote Back                |
+| ovr_DpadUp           | Remote 上                  |
+| ovr_DpadDown         | Remote 下                  |
+| ovr_DpadLeft         | Remote 左                  |
+| ovr_DpadRight        | Remote 右                  |
+
+※ OVRInput.RawButtonでHTC VICEの入力を判断できるか未確認。
 
 コントローラとキーコードの対応は以下を参考に。<br>　　
 <a href="https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/">
