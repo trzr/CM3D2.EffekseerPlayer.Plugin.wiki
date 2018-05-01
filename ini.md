@@ -109,5 +109,6 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 </a>
 
 [OculusController]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
+[OVRController]:https://docs.unity3d.com/Manual/OpenVRControllers.html
 [KeyCode]:https://docs.unity3d.com/560/Documentation/ScriptReference/KeyCode.html
 [KeyMap]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
