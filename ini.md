@@ -9,6 +9,8 @@ iniファイルの項目を以下に示します。
 |ToggleWindowModifier  |string  | -         | -     | メニュー表示キーの修飾キー(alt, control, shiftを指定可能)<br> (カンマ区切りで複数指定可)<br> 指定キーのいずれか一つで判定
 |PlayStopKeyCode       |string  | null      | 0.2.0 | すべてのエフェクトを停止するキー. カンマ区切りで複数キーを指定
 |PlayStopKeyCodeVR     |string  | null      | 0.2.0 | すべてのエフェクトを停止するキー. VRモードの場合にのみ有効
+|PlayPauseKeyCode      |string  | null      | 0.2.2 | すべてのエフェクトを一時停止/再開するキー. カンマ区切りで複数キーを指定
+|PlayPauseKeyCodeVR    |string  | null      | 0.2.2 | すべてのエフェクトを一時停止/再開するキー. VRモードの場合にのみ有効
 |efkDir                |string  | --        | -     | efkディレクトリ<br>指定パスが存在しない場合はUnityInjector\Config\efkを使用
 |SliderMaxLocation     | float  |  2        | -     | 位置をするスライダーの最大値
 |SliderMaxScale        | float  |  10       | -     | スケールを指定するスライダーの最大値
@@ -59,13 +61,30 @@ PlayStopKeyCode/PlayStopKeyCodeVRは、GUI操作無しでエフェクトを停�
 指定可能なキーコードはUnityの標準[KeyCode][]の他、  
 Shift,Alt,ControlなどのEventModifiers、  
 OVRInput.RawButton(接頭辞としてovr_を付加すること)をサポートします。  
+※ また、エディット画面のお試しで再生しているエフェクトは**操作対象外**となります。  
 以下の設定では、Shift+F1でエフェクトを全停止するようになります。  
+
 
 ~~~ ini
 ; 設定ファイル
 [Config]
-; エフェクト全停止キー
+; エフェクト全停止用キー
 PlayStopKeyCode=Shift,F1
+~~~
+
+#### ○設定例4: 一時停止キーの設定
+PlayPauseKeyCode/PlayPauseKeyCodeVRは、GUI操作無しでエフェクトを一時停止、または一時停止から復帰するキーコードです。  
+キーの指定方法は停止キーと同様です。  
+最初に押した時は一時停止となり、次押したら再開となります。  
+※ また、エディット画面のお試しで再生しているエフェクトは**操作対象外**となります。  
+以下の設定では、Shift+F2でエフェクトを一時停止/再開するようになります。  
+
+
+~~~ ini
+; 設定ファイル
+[Config]
+; エフェクト一時停止/再開用キー
+PlayPauseKeyCode=Shift,F2
 ~~~
 
 OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対応表を以下に示します。　　
