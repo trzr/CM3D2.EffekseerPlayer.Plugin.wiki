@@ -89,22 +89,22 @@ PlayPauseKeyCode=Shift,F2
 
 OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対応表を以下に示します。　　
 
-| iniに指定する文字列  | Oculus                     | VIVE (未確認)
-|:---------------------|:---------------------------|:-------------
-| ovr_A                | Touch A                    | Right Controller Menu Button
+| iniに指定する文字列  | Oculus                     |
+|:---------------------|:---------------------------|
+| ovr_A                | Touch A                    |
 | ovr_B                | Touch B                    | 
-| ovr_X                | Touch X                    | Left Controller Menu Button
+| ovr_X                | Touch X                    | 
 | ovr_Y                | Touch Y                    | 
-| ovr_LIndexTrigger    | Touch 左人差し指トリガー   | Left Controller Trigger
-| ovr_LHandTrigger     | Touch 左中指トリガー       | Left Controller Grip Button
-| ovr_LThumbstick      | Touch 左アナログスティック | Left Controller Trackpad
+| ovr_LIndexTrigger    | Touch 左人差し指トリガー   |
+| ovr_LHandTrigger     | Touch 左中指トリガー       |
+| ovr_LThumbstick      | Touch 左アナログスティック |
 | ovr_LThumbstickUp    | Touch 左アナログスティック上 |
 | ovr_LThumbstickDown  | Touch 左アナログスティック下 |
 | ovr_LThumbstickLeft  | Touch 左アナログスティック左 |
 | ovr_LThumbstickRight | Touch 左アナログスティック右 |
-| ovr_RIndexTrigger    | Touch 右人差し指トリガー   | Right Controller Trigger
-| ovr_RHandTrigger     | Touch 右中指トリガー       | Right Controller Grip Button
-| ovr_RThumbstick      | Touch 右アナログスティック | Right Controller Trackpad
+| ovr_RIndexTrigger    | Touch 右人差し指トリガー   |
+| ovr_RHandTrigger     | Touch 右中指トリガー       |
+| ovr_RThumbstick      | Touch 右アナログスティック | 
 | ovr_RThumbstickUp    | Touch 右アナログスティック上 |
 | ovr_RThumbstickDown  | Touch 右アナログスティック下 |
 | ovr_RThumbstickLeft  | Touch 右アナログスティック左 |
@@ -116,8 +116,6 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 | ovr_DpadLeft         | Remote 左                  |
 | ovr_DpadRight        | Remote 右                  |
 
-※ OVRInput.RawButtonでHTC VICEの入力を判断できるか未確認。
-
 コントローラとキーコードの対応は以下を参考に。<br>　　
 <a href="https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/">
 <img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18405853_1107404429366026_8436714210695577600_n.png?_nc_cat=0&oh=2df209968c08d832d077a49241cbc2af&oe=5B926FC0" height="240" alt="Oculus Remote">
@@ -126,6 +124,20 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 <a href="https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/">
 <img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18316360_1107404456032690_2343950540339150848_n.png?_nc_cat=0&oh=32a9a0c0e8452c6754ab532d70a723e5&oe=5B953FFE", height="240" alt="Oculus Touch" >
 </a>
+
+<br>  
+
+**HTC VIVE**は、現在未対応。　　次版以降対応するかも？  
+<!--
+ Left Controller Menu Button
+ Left Controller Trackpad
+ Left Controller Trigger
+ Left Controller Grip Button
+ Right Controller Menu Button
+　Right Controller Trackpad
+ Right Controller Trigger
+　Right Controller Grip Button
+-->
 
 [OculusController]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
 [OVRController]:https://docs.unity3d.com/Manual/OpenVRControllers.html
