@@ -87,6 +87,7 @@ PlayPauseKeyCode/PlayPauseKeyCodeVRは、GUI操作無しでエフェクトを一
 PlayPauseKeyCode=Shift,F2
 ~~~
 
+### Oculus用指定キーコード
 OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対応表を以下に示します。　　
 
 | iniに指定する文字列  | Oculus                     |
@@ -127,34 +128,25 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 
 <br>  
 
-**HTC VIVE**は、現在未対応。　　次版以降対応するかも？  
-<!--
+### VIVE用指定キーコード
+**HTC VIVE**の対応は、現在試行中です。
 
 | iniに指定する文字列     | VIVE                       |
 |:---------------------|:---------------------------|
-| vive_LTrigger        | 左人指し指トリガー             |
-| vive_LTouchpad       | 左タッチパッド(Trackpad)       | 
-| vive_LMenu           | 左メニューボタン               | 
-| vive_LGrip           | 左グリップボダン               | 
-| vive_RTrigger        | 右人指し指トリガー             |
-| vive_RTouchpad       | 右タッチパッド(Trackpad)       | 
-| vive_RMenu           | 右メニューボタン               | 
-| vive_RGrip           | 右グリップボダン               | 
-| ovr_Start            | Touch Start(メニューボタン)/Remote Start |
-| ovr_Back             | Remote Back                |
-| ovr_DpadUp           | Remote 上                  |
-| ovr_DpadDown         | Remote 下                  |
-| ovr_DpadLeft         | Remote 左                  |
-| ovr_DpadRight        | Remote 右                  |
- Left Controller Menu Button
- Left Controller Trackpad
- Left Controller Trigger
- Left Controller Grip Button
- Right Controller Menu Button
-　Right Controller Trackpad
- Right Controller Trigger
-　Right Controller Grip Button
--->
+| vive_LMenu           | (1)左メニューボタン             | 
+| vive_LTouchpad       | (2)左タッチパッド(Trackpad)     | 
+| vive_LTrigger        | (7)左人指し指トリガー           |
+| vive_LGrip           | (8)左グリップボダン              | 
+| vive_RMenu           | (1)右メニューボタン              | 
+| vive_RTouchpad       | (2)右タッチパッド(Trackpad)      | 
+| vive_RTrigger        | (7)右人指し指トリガー            |
+| vive_RGrip           | (8)右グリップボダン               | 
+
+<br>
+<a>
+<img src="https://docs.unity3d.com/uploads/Main/vive_controllers.png", height="360" alt="VIVE">
+</a>
+
 
 [OculusController]:https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/
 [OVRController]:https://docs.unity3d.com/Manual/OpenVRControllers.html
