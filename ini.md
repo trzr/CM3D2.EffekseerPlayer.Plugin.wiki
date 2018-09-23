@@ -12,6 +12,8 @@ iniファイルの項目を以下に示します。
 |PlayPauseKeyCode      |string  | null      | 0.2.2 | すべてのエフェクトを一時停止/再開するキー. カンマ区切りで複数キーを指定
 |PlayPauseKeyCodeVR    |string  | null      | 0.2.2 | すべてのエフェクトを一時停止/再開するキー. VRモードの場合にのみ有効
 |efkDir                |string  | --        | -     | efkディレクトリ<br>指定パスが存在しない場合はUnityInjector\Config\efkを使用
+|ColorPresetDir        |string  | --        | 0.3.0 | カラープリセット用ディレクトリ<br>未指定の場合、efkDirを使用
+|ColorPresetMax        | int    | 50        | 0.3.0 | カラープリセットの最大数
 |SliderMaxLocation     | float  |  2        | -     | 位置をするスライダーの最大値
 |SliderMaxScale        | float  |  10       | -     | スケールを指定するスライダーの最大値
 |SliderMaxSpeed        | float  |  10       | 0.1.0 | 再生速度を指定するスライダーの最大値
