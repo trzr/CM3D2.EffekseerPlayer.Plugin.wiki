@@ -24,6 +24,11 @@ Effekseerプロジェクト上でwavファイルを指定した場合、
 ご興味のある方は、[公式サイト](https://effekseer.github.io/jp/contribute.html)にアクセスしてみてください。  
 配布されているefkprojから.efk形式にエクスポートすることで、本プラグインから利用できるようになります。  
 
+###### ◇ Effekseer 1.4について
+Effekseer 1.4について、大部分は以前のefkファイルで問題なく再生できますが、  
+一部は再生がうまくいかないケースもあるようなので、1.4用にサンプルエフェクトをエクスポートしなおしています。  
+必要に応じて[ロダ]から入手し、差し替えてください。
+
 
 [Effekseer]:https://effekseer.github.io/jp/
 [ロダ]:https://ux.getuploader.com/trzr_tool/
