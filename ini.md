@@ -121,11 +121,11 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 
 コントローラとキーコードの対応は以下を参考に。<br>　　
 <a href="https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/">
-<img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18405853_1107404429366026_8436714210695577600_n.png?_nc_cat=0&oh=2df209968c08d832d077a49241cbc2af&oe=5B926FC0" height="240" alt="Oculus Remote">
+<img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18405853_1107404429366026_8436714210695577600_n.png?_nc_cat=110&oh=bdd4cf0dd062829b234a4a4db0154a3f&oe=5C5830C0" height="240" alt="Oculus Remote">
 </a>
 
 <a href="https://developer.oculus.com/documentation/unity/latest/concepts/unity-ovrinput/">
-<img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18316360_1107404456032690_2343950540339150848_n.png?_nc_cat=0&oh=32a9a0c0e8452c6754ab532d70a723e5&oe=5B953FFE", height="240" alt="Oculus Touch" >
+<img src="https://scontent-nrt1-1.xx.fbcdn.net/v/t39.2365-6/18316360_1107404456032690_2343950540339150848_n.png?_nc_cat=101&oh=664950369d659f2cb4d769a2cf4ef0b8&oe=5C5B00FE", height="240" alt="Oculus Touch" >
 </a>
 
 <br>  
@@ -145,8 +145,8 @@ OVRInput.RawButtonのキーコード(本iniファイル指定用文字列)と対
 | vive_RGrip           | (8)右グリップボダン               | 
 
 <br>
-<a>
-<img src="https://docs.unity3d.com/uploads/Main/vive_controllers.png", height="360" alt="VIVE">
+<a href="https://docs.unity3d.com/Manual/OpenVRControllers.html">
+<img src="https://docs.unity3d.com/uploads/Main/vive_controllers.jpg", height="360" alt="VIVE">
 </a>
 
 
